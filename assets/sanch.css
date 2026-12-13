@@ -1,0 +1,48 @@
+/* वास्तुशांती संच — सामायिक शैली: वरची संच-पट्टी, विभाग-पट्टी, पुढे/मागे, मंडल, रेकॉर्डिंग, खुणांची स्थिती */
+html{scroll-padding-top:76px}
+.setnav{background:#2a1210;color:#fff;font:600 15px/1.2 Mukta,"Noto Sans Devanagari",sans-serif}
+.setnav .in{max-width:1180px;margin:0 auto;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:6px max(5vw,12px);align-items:center}
+.setnav .in::-webkit-scrollbar{display:none}
+.setnav a{color:#f6e9e2;text-decoration:none;padding:8px 12px;border-radius:8px;white-space:nowrap;min-height:40px;display:inline-flex;align-items:center}
+.setnav a[aria-current]{background:#f2b705;color:#2a1210}
+.setnav b{color:#f2b705;font-family:"Tiro Devanagari Marathi",serif;font-weight:400;margin-right:8px;white-space:nowrap}
+
+.vtabs-wrap{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.vtabs{max-width:1180px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:8px max(5vw,12px);scroll-behavior:smooth}
+.vtabs::-webkit-scrollbar{display:none}
+.vtabs button{flex:none;display:inline-flex;align-items:center;gap:7px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:7px 14px 7px 8px;min-height:44px;border-radius:999px;font:600 15.5px/1.2 Mukta,"Noto Sans Devanagari",sans-serif;cursor:pointer;white-space:nowrap}
+.vtabs button .n{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--hal2);color:var(--kum);font-size:13px;font-weight:800}
+.vtabs button[aria-selected=true]{background:var(--kum);border-color:var(--kum);color:#fff}
+.vtabs button[aria-selected=true] .n{background:#fff;color:var(--kum)}
+[role=tabpanel][hidden]{display:none!important}
+.vpager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:30px;padding-top:16px;border-top:1px solid var(--line)}
+.vpager a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:10px;border:1.5px solid var(--kum);color:var(--kum);text-decoration:none;font-weight:600}
+.vpager a.nx{background:var(--kum);color:#fff;margin-left:auto}
+
+.vm-fig{background:var(--hal2);border-radius:18px;padding:12px;box-shadow:0 14px 30px rgba(0,0,0,.25);color:var(--ink);margin:0}
+.vm-fig svg{display:block;width:100%;height:auto}
+.vm-fig svg rect.p{cursor:pointer}
+.vm-cap{text-align:center;font-size:15px;line-height:1.5;margin-top:6px;min-height:3em}
+.vm-cap b{font-family:"Tiro Devanagari Marathi",serif;font-weight:400;font-size:20px;color:var(--kum)}
+.vm-more{text-align:center;font-size:14px;margin-top:6px}
+.vm-more a{color:var(--kum);font-weight:600}
+
+.rec{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0 0}
+.rec audio{height:36px;max-width:100%}
+.rec small{color:var(--mute);font-size:14px}
+.rec.miss audio{display:none}
+.rec.miss small::after{content:" — रेकॉर्डिंग अजून बाकी"}
+
+.vs-sync{font-size:14px;color:var(--mute);margin:4px 0 12px}
+.vs-sync.db{color:var(--leaf)}.vs-sync.none{color:var(--kum);font-weight:600}
+.done-tag{display:inline-block;background:var(--leaf);color:#fff;border-radius:6px;padding:0 8px;font-size:13.5px;font-weight:700;margin-right:6px;vertical-align:1px}
+
+.pt{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;margin:4px 10px 4px 0;vertical-align:middle}
+.pt-no{display:inline-grid;place-items:center;min-width:30px;height:22px;border-radius:6px;background:var(--hal2);color:var(--kum);font-size:12.5px;font-weight:800;padding:0 4px}
+.pt-yt{display:inline-flex;align-items:center;gap:6px;background:var(--kum);color:#fff!important;text-decoration:none;border-radius:10px;padding:8px 14px;min-height:44px;font-weight:600;font-size:15px}
+.pt-yt.s{background:none;color:var(--kum)!important;border:1.5px solid var(--kum)}
+.pt-live{display:inline-flex;align-items:center;min-height:36px;border:1.5px dashed var(--line);border-radius:10px;padding:4px 12px;font-size:15px}
+.pt .rec{margin:0}
+.pt-tx{font-size:14px;font-weight:600}
+.kchip{display:inline-block;border-radius:6px;padding:0 8px;font-size:13px;font-weight:700;color:#fff;margin-right:4px}
+.kchip.yt{background:var(--kum)}.kchip.rec{background:#1f4fa3}.kchip.live{background:#6e4f49}
